@@ -17,9 +17,10 @@ your answer is right, and worked solutions are in [`course/solutions/`](course/s
 
 ## The SQL notebooks
 
-Track 4 (SQL & Databases) and a few other notebooks query a PostgreSQL database of pitches. To run them, load your
-own copy, copy `.env.example` to `.env` and fill in your connection settings. Never commit `.env`. Everything
-else works without a database, including Advanced SQL (Track 10), which uses DuckDB inside the notebook.
+Track 4 (SQL & Databases) and the third Job-Ready capstone query a PostgreSQL database of pitches
+(`core.pitches`). To run them, load your own copy, copy `.env.example` to `.env` and fill in your connection
+settings. Never commit `.env`. Everything else works without a database: the lessons read the sample of pitch data
+in `data/practice_data.csv`, and Advanced SQL (Track 10) uses DuckDB inside the notebook.
 
 ## On your phone
 
