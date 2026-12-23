@@ -25,6 +25,7 @@ Your brain consolidates what you learned between sessions, especially while you 
 
 You will forget most of a notebook within a month unless you revisit it. Fix that cheaply:
 - **After one week**, redo two or three exercises from the notebook without looking at your old answers.
+  `python course/reset.py <notebook name>` gives you a fresh copy and keeps your old one in `course/my_attempts/`.
 - **After one month**, do it again with different exercises.
 - Keep a short **learning log**: one line per session with what you did and what confused you. Reread it weekly.
 

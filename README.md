@@ -15,6 +15,12 @@ your answer is right, and worked solutions are in [`course/solutions/`](course/s
    and create the environment (`pip install -r course/requirements.txt`).
 3. Read [`course/README.md`](course/README.md) for the 12 tracks, the suggested order and the junior-to-senior map.
 
+## Starting an exercise over
+
+Running and saving a notebook keeps your answers in it. To get a fresh copy, close the notebook and run
+`python course/reset.py <part of its name>` from the project folder (`--list` shows what you have changed, `--all`
+resets everything). Your version is saved to `course/my_attempts/` first, so nothing is lost.
+
 ## The SQL notebooks
 
 Track 4 (SQL & Databases) and the third Job-Ready capstone query a PostgreSQL database of pitches

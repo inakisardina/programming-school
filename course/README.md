@@ -305,7 +305,19 @@ If you already know basic Python, skim the Python notebooks by doing their exerc
    - An `AssertionError` message gives a hint about what's wrong.
 5. Stuck for more than 15 minutes? Re-read the related lesson section, then look at the solution, then **close it and write it again yourself**.
 
-To start an exercise over, copy the starter code from the original notebook, or restore the file with git.
+### Starting an exercise over
+
+Your answers are saved in the notebook, so to practice it again you need a fresh copy. Close the notebook, then run
+this from the project folder:
+
+```
+python course/reset.py --list                  # which notebooks you have changed
+python course/reset.py 01_variables_and_types  # reset one (any unique part of its name works)
+python course/reset.py --all                   # reset every notebook you have changed
+```
+
+Before resetting, your version is copied to `course/my_attempts/` with the date and time in its name, so you can
+always compare an old attempt with a new one. The untouched notebooks are stored in `course/originals.zip`.
 
 ## Setup
 

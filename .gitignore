@@ -1,4 +1,5 @@
 .env
+course/my_attempts/
 .venv/
 __pycache__/
 .ipynb_checkpoints/
